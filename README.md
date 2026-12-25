@@ -22,4 +22,6 @@ The site uses plain HTML, CSS, and JavaScript. Shared styles and interactions ar
 
 ## Preview and deploy
 
-Open `public/index.html` in a browser or serve the `public` directory with a static file server. Netlify is configured to publish `public` and resolve the short page routes.
+Open `public/index.html` in a browser or serve the `public` directory with a static file server.
+
+The GitHub Actions workflow in `.github/workflows/deploy-pages.yml` publishes `public` when changes are pushed to `main`. To enable it, open the repository's **Settings → Pages** and set **Build and deployment → Source** to **GitHub Actions**. The existing `netlify.toml` also configures Netlify to publish `public` and resolve the short page routes.
