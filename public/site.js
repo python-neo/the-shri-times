@@ -23,18 +23,21 @@ if (holders.length) {
 const talker = document.querySelector(".talker");
 if (talker) {
   const ideas = [
-    "Interview the person who has worked at our school the longest.",
-    "Write up a match from the losing side.",
-    "Review the last book you couldn't put down.",
-    "Which school bus route is the best one? Prove it.",
-    "Invent a sport for the lunch break. Explain the rules.",
-    "Write a poem without using the letter E.",
-    "Draw a comic about a very long Monday.",
-    "Ask three people about their first day at school.",
-    "Follow one lost water bottle for a week.",
-    "Where do you get the best dosa in Hyderabad? Defend your answer.",
-    "Explain something you know that your teacher doesn't.",
-    "Write a mystery that starts in the library.",
+    "Write about your favourite movie and why you loved it.",
+    "Write about your favourite hobby and why you love it.",
+    "Write an alternate ending to a popular fairytale.",
+    "Interview the bus didis and bhaiyas.",
+    "Write about the best trip you've been on and what made you love it.",
+    "Explain the story behind a famous song or folktale.",
+    "Write about a childhood memory you will forever treasure.",
+    "Describe an exciting experience at school.",
+    "Explore a fascinating scientific discovery in space, technology, or psychology.",
+    "Answer a weird question you've always wanted to ask.",
+    "Share a theory about your favourite fandom.",
+    "Write about a famous person you look up to and why.",
+    "Share your take on school life, trends, or a debate.",
+    "Create your own riddle, crossword, quiz, brain teaser, trivia, game, or interactive idea.",
+    "Write about an achievement you're proud of and how you worked towards it.",
   ].sort(() => Math.random() - 0.5);
   const bubble = document.querySelector(".bubble");
   const text = document.querySelector("#idea");
