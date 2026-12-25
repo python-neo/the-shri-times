@@ -47,7 +47,7 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em;
 .logo { display: inline-flex; align-items: baseline; font: 900 2.75rem/1 var(--head); text-decoration: none; white-space: nowrap; }
 .logo span { display: inline-block; transition: transform .3s var(--spring); }
 .logo .the { font-size: .5em; margin-right: .3em; transform: rotate(-8deg) translateY(-.35em); }
-.logo .s { color: var(--red); }
+.logo .s { color: #ffc81a; }
 .logo .t { color: var(--blue); }
 .logo .t:first-of-type { margin-left: 0; }
 .logo .gap { margin-left: .22em; }
@@ -74,7 +74,7 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em;
 /* ---------- Home stage ---------- */
 .stage {
   --d: clamp(300px, min(calc(100svh - 15.5rem), 56vw), 660px);
-  position: relative; background: var(--blue) url("img/marks-blue.svg") center top;
+  position: relative; background: var(--blue) url("img/marks-home.svg") center top;
   padding: 5.25rem var(--gutter) 5rem; display: grid; justify-items: center;
 }
 .stage::after, .banner::after { bottom: -4px; transform: scaleY(-1); }
@@ -124,16 +124,15 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: .2em;
   display: inline-block; margin-top: 1.6rem; background: var(--red); color: var(--paper); text-decoration: none;
   font: 900 1.6rem/1 var(--head); padding: 1rem 1.6rem 1.05rem; clip-path: var(--slip); transition: transform .3s var(--spring), background-color .2s;
 }
+.home .btn { background: #ffc81a; color: var(--ink); }
+.home .btn:hover { background: #1f5cc4; color: var(--paper); }
 .btn:hover { transform: rotate(-2deg) scale(1.05); background: var(--ink); }
 .btn:active { transform: scale(.97); }
 .btn:focus-visible { background: var(--ink); text-decoration: underline; }
 
 /* ---------- Inside pages ---------- */
 .banner { position: relative; overflow: hidden; background-position: center 38%; padding: 5.5rem var(--gutter) 5.5rem; }
-.about .banner { background-color: var(--red); background-image: url("img/marks-red.svg"); }
-.team .banner { background-color: var(--yellow); background-image: url("img/marks-yellow.svg"); }
-.editions .banner { background-color: var(--green); background-image: url("img/marks-green.svg"); }
-.contact .banner { background-color: var(--blue); background-image: url("img/marks-blue.svg"); }
+.about .banner, .team .banner, .editions .banner, .contact .banner { background-color: var(--blue); background-image: url("img/marks-home.svg"); }
 .banner .wrap { position: relative; }
 .banner h1 {
   display: inline-block; background: var(--paper); clip-path: var(--slip); rotate: -2deg;
